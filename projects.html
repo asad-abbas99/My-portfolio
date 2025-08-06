@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .card {
+            height: 500px; /* Fixed height for all cards */
+        }
+        .card-img-top {
+            height: 200px; /* Fixed height for images */
+            object-fit: cover; /* Ensures images maintain aspect ratio */
+        }
+        .card-body {
+            height: 250px; /* Fixed height for card body */
+            overflow-y: auto; /* Adds scroll if content overflows */
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <!-- <a class="navbar-brand" href="index.html">My Portfolio</a> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="container mt-5">
+        <h2 class="text-center">My Projects</h2>
+        <p class="text-center">Here are some of my latest projects.</p>
+
+        <div class="row">
+            <!-- Project 1 -->
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="assets/images/digi.png" class="card-img-top" alt="WordPress Web Development">
+                    <div class="card-body">
+                        <h5 class="card-title">WordPress Web Development</h5>
+                        <p class="card-text">Designed and developed a responsive WordPress website with custom themes, SEO optimization, plugin integration, and user-friendly interface for seamless performance and easy content management.</p>
+                        <div class="d-flex gap-2">
+                            <span class="badge bg-primary">WordPress</span>
+                            <span class="badge bg-success">SEO</span>
+                            <span class="badge bg-warning text-dark">Plugins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="assets/images/islamic dreams.png" class="card-img-top" alt="Django Web Development">
+                    <div class="card-body">
+                        <h5 class="card-title">Django Web Development</h5>
+                        <p class="card-text">Developed a dynamic Django web application with secure user authentication, responsive UI, database integration, and custom features, ensuring high performance, scalability, and user-friendly experience.</p>
+                        <div class="d-flex gap-2">
+                            <span class="badge bg-primary">Django</span>
+                            <span class="badge bg-success">Python</span>
+                            <span class="badge bg-warning text-dark">Database</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="assets/images/seo golden adv.png" class="card-img-top" alt="SEO Project">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO (Search Engine Optimization)</h5>
+                        <p class="card-text">SEO project achieved 1st position on SERP through strategic keyword targeting, technical optimization, high-quality content, and authoritative backlinks, driving significant traffic and conversions.</p>
+                        <div class="d-flex gap-2">
+                            <span class="badge bg-primary">SEO</span>
+                            <span class="badge bg-success">Content Strategy</span>
+                            <span class="badge bg-warning text-dark">Technical Optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 Hussain Mujtaba. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap & jQuery Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
